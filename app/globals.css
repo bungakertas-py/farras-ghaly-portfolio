@@ -1,0 +1,482 @@
+@import "tailwindcss";
+
+@theme {
+  /* Atmospheric Design System — Swiss Minimalist + Air Quality
+     Source of truth: stitch_swiss_helvetica_portfolio/atmospheric_design_system/DESIGN.md
+     Brand: charcoal foundation, teal/cyan secondary, haze atmospheric layers.
+     Orange / yellow / red are reserved for AQI signaling only. */
+  --color-background: #f8f9fa;
+  --color-surface: #f8f9fa;
+  --color-surface-bright: #f8f9fa;
+  --color-surface-dim: #d9dadb;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f3f4f5;
+  --color-surface-container: #edeeef;
+  --color-surface-container-high: #e7e8e9;
+  --color-surface-container-highest: #e1e3e4;
+  --color-surface-variant: #e1e3e4;
+  --color-on-background: #191c1d;
+  --color-on-surface: #191c1d;
+  --color-on-surface-variant: #434848;
+  --color-inverse-surface: #2e3132;
+  --color-inverse-on-surface: #f0f1f2;
+  --color-outline: #737878;
+  --color-outline-variant: #c3c7c7;
+  --color-surface-tint: #596060;
+
+  --color-primary: #171e1e;
+  --color-primary-container: #2c3333;
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #949b9b;
+  --color-inverse-primary: #c1c8c7;
+
+  /* Secondary = teal slate family (NOT orange — orange is AQI-only). */
+  --color-secondary: #426465;
+  --color-secondary-container: #c2e7e8;
+  --color-on-secondary: #ffffff;
+  --color-on-secondary-container: #46686a;
+
+  --color-tertiary: #121f1d;
+  --color-tertiary-container: #273432;
+  --color-on-tertiary: #ffffff;
+  --color-on-tertiary-container: #8e9d99;
+
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+  --color-on-error: #ffffff;
+  --color-on-error-container: #93000a;
+
+  /* Fixed-tone variants per the design system — used for stable accents
+     that should NOT swap between light/dark schemes (e.g. button hovers). */
+  --color-primary-fixed: #dde4e3;
+  --color-primary-fixed-dim: #c1c8c7;
+  --color-on-primary-fixed: #161d1d;
+  --color-on-primary-fixed-variant: #414848;
+  --color-secondary-fixed: #c5e9ea;
+  --color-secondary-fixed-dim: #a9cdce;
+  --color-on-secondary-fixed: #002021;
+  --color-on-secondary-fixed-variant: #2a4c4d;
+  --color-tertiary-fixed: #d7e6e2;
+  --color-tertiary-fixed-dim: #bbcac6;
+  --color-on-tertiary-fixed: #111e1c;
+  --color-on-tertiary-fixed-variant: #3c4947;
+
+  /* Atmospheric accents — hazy greys + muted blues for backdrop layers */
+  --color-haze: #a5c9ca;
+  --color-haze-light: #e7f6f2;
+
+  /* AQI palette — used ONLY for air-quality status chips, signaling,
+     and project-site pins on the map. Desaturated per spec. */
+  --color-aqi-good: #66bb6a;
+  --color-aqi-moderate: #ffca28;
+  --color-aqi-unhealthy: #ff7043;
+  --color-aqi-critical: #ba1a1a;
+
+  /* Typography — Hanken Grotesk (display) + Inter (body) */
+  --font-display: var(--font-hanken-grotesk);
+  --font-body: var(--font-inter);
+
+  --text-display-xl: 120px;
+  --text-display-xl--line-height: 110px;
+  --text-display-xl--letter-spacing: -0.04em;
+  --text-display-xl--font-weight: 800;
+
+  --text-display-lg: 80px;
+  --text-display-lg--line-height: 84px;
+  --text-display-lg--letter-spacing: -0.03em;
+  --text-display-lg--font-weight: 700;
+
+  --text-headline-lg: 48px;
+  --text-headline-lg--line-height: 52px;
+  --text-headline-lg--letter-spacing: -0.02em;
+  --text-headline-lg--font-weight: 700;
+
+  --text-headline-md: 32px;
+  --text-headline-md--line-height: 36px;
+  --text-headline-md--letter-spacing: -0.01em;
+  --text-headline-md--font-weight: 600;
+
+  --text-body-lg: 20px;
+  --text-body-lg--line-height: 30px;
+
+  --text-body-md: 16px;
+  --text-body-md--line-height: 24px;
+
+  --text-label-md: 14px;
+  --text-label-md--line-height: 16px;
+  --text-label-md--letter-spacing: 0.05em;
+  --text-label-md--font-weight: 600;
+
+  --text-caption: 12px;
+  --text-caption--line-height: 16px;
+
+  /* Spacing */
+  --spacing-unit-xs: 4px;
+  --spacing-unit-sm: 8px;
+  --spacing-unit-md: 16px;
+  --spacing-unit-lg: 32px;
+  --spacing-unit-xl: 64px;
+  --spacing-unit-xxl: 128px;
+  --spacing-gutter: 24px;
+  --spacing-margin: 64px;
+
+  /* Sharp corners — Swiss style */
+  --radius-DEFAULT: 0px;
+  --radius-lg: 0px;
+  --radius-xl: 0px;
+}
+
+:root {
+  --background: var(--color-background);
+  --foreground: var(--color-on-background);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar — Swiss minimalist, muted outline default with haze hover.
+   Per spec: hover transitions to a hazy blue (#a5c9ca). */
+html {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-outline) transparent;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-outline);
+  border-radius: 0;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-haze);
+}
+::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body), Inter, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Asymmetric 12-col grid utility (matches Stitch template) */
+.asymmetric-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 24px;
+}
+
+/* Horizon line — subtle 1px outline at 15% opacity, mimics horizon.
+   Matches the reference "layout about" exactly. */
+.horizon-line {
+  height: 1px;
+  width: 100%;
+  background-color: var(--color-outline);
+  opacity: 0.15;
+}
+
+/* Atmospheric fade — mask image fading the bottom of a portrait into the
+   surface. Matches the reference: solid top 60%, full transparency at 100%. */
+.atmospheric-fade {
+  mask-image: linear-gradient(to bottom, black 60%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to bottom, black 60%, transparent 100%);
+}
+
+/* About: floating skill chip — gentle bob animation */
+@keyframes skill-float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+.skill-chip-float {
+  animation: skill-float 5.5s ease-in-out infinite;
+  will-change: transform;
+}
+
+/* Skeleton loading — shimmer block for image / content placeholders */
+@keyframes skeleton-shimmer {
+  0% {
+    background-position: -200px 0;
+  }
+  100% {
+    background-position: calc(200px + 100%) 0;
+  }
+}
+.skeleton {
+  background-color: rgba(0, 0, 0, 0.06);
+  background-image: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(0, 0, 0, 0.04) 50%,
+    transparent 100%
+  );
+  background-size: 200px 100%;
+  background-repeat: no-repeat;
+  animation: skeleton-shimmer 1.5s infinite ease-in-out;
+}
+.skeleton-dark {
+  background-color: rgba(255, 255, 255, 0.05);
+  background-image: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.08) 50%,
+    transparent 100%
+  );
+  background-size: 200px 100%;
+  background-repeat: no-repeat;
+  animation: skeleton-shimmer 1.5s infinite ease-in-out;
+}
+
+/* CV flipbook page styling — Swiss white card with page number */
+.cv-flipbook {
+  background: transparent;
+}
+.cv-page {
+  background: #ffffff;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+}
+.cv-page-number {
+  position: absolute;
+  bottom: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: var(--font-body), monospace;
+  font-size: 9px;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: rgba(38, 50, 56, 0.5);
+  pointer-events: none;
+}
+
+/* Slide enter animation — subtle fade + lift */
+@keyframes slide-enter {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.animate-slide-enter {
+  animation: slide-enter 450ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Map: project pins — desaturated AQI-unhealthy tone signals "air quality
+   monitoring site." Per spec, orange is reserved for AQI signaling. */
+.project-pin {
+  width: 14px;
+  height: 14px;
+  background: var(--color-aqi-unhealthy);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: transform 200ms ease-out, box-shadow 200ms ease-out;
+  box-shadow: 0 0 0 3px rgba(255, 112, 67, 0.22);
+}
+.project-pin:hover {
+  transform: scale(1.45);
+  box-shadow: 0 0 0 6px rgba(255, 112, 67, 0.38);
+}
+
+/* Map: workplace / affiliation pin — primary-container charcoal */
+.workplace-pin {
+  width: 14px;
+  height: 14px;
+  background: var(--color-primary-container);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: transform 200ms ease-out, box-shadow 200ms ease-out;
+  box-shadow: 0 0 0 3px rgba(44, 51, 51, 0.22);
+}
+.workplace-pin:hover {
+  transform: scale(1.45);
+  box-shadow: 0 0 0 6px rgba(44, 51, 51, 0.38);
+}
+
+/* Map: module pin — haze fill with charcoal ring; sits in the design system's
+   haze family, distinct from project orange and affiliation navy. */
+.module-pin {
+  width: 14px;
+  height: 14px;
+  background: var(--color-haze);
+  border: 2px solid var(--color-primary);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: transform 200ms ease-out, box-shadow 200ms ease-out;
+  box-shadow: 0 0 0 3px rgba(165, 201, 202, 0.45);
+}
+.module-pin:hover {
+  transform: scale(1.45);
+  box-shadow: 0 0 0 6px rgba(165, 201, 202, 0.6);
+}
+
+/* Map: popup overrides — Swiss white card, sharp corners, no tail bubble */
+.maplibregl-popup.project-popup .maplibregl-popup-content {
+  padding: 0;
+  background: #ffffff;
+  border-radius: 0;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+  font-family: var(--font-body), Inter, sans-serif;
+  overflow: hidden;
+}
+.maplibregl-popup.project-popup .maplibregl-popup-close-button {
+  font-size: 22px;
+  color: #ffffff;
+  background: rgba(0, 0, 0, 0.55);
+  width: 28px;
+  height: 28px;
+  line-height: 26px;
+  text-align: center;
+  padding: 0;
+  border-radius: 0;
+  top: 8px;
+  right: 8px;
+  z-index: 2;
+}
+.maplibregl-popup.project-popup .maplibregl-popup-close-button:hover {
+  background: var(--color-aqi-unhealthy);
+}
+.maplibregl-popup.project-popup .maplibregl-popup-tip {
+  border-top-color: #ffffff;
+  border-bottom-color: #ffffff;
+}
+
+.map-popup .popup-cover {
+  width: 100%;
+  background: #e1e7ed;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.map-popup .popup-cover img {
+  width: 100%;
+  height: auto;
+  max-height: 320px;
+  object-fit: contain;
+  display: block;
+  filter: saturate(0.4);
+  transition: filter 400ms ease;
+}
+.map-popup:hover .popup-cover img {
+  filter: saturate(1);
+}
+.map-popup .popup-body {
+  padding: 14px 16px 16px;
+}
+.map-popup .popup-type {
+  display: block;
+  font-family: var(--font-body), monospace;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-secondary);
+}
+.map-popup h4 {
+  font-family: var(--font-display), sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.25;
+  color: #202529;
+  margin: 6px 0 0;
+  letter-spacing: -0.01em;
+}
+.map-popup p {
+  font-size: 12px;
+  line-height: 1.5;
+  color: #546e7a;
+  margin: 8px 0 0;
+}
+.map-popup .popup-meta {
+  display: block;
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid #cfd8dc;
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #78909c;
+  font-weight: 500;
+}
+.map-popup .popup-meta-sep {
+  color: #b0bec5;
+}
+
+/* Hover tooltip — dark Swiss chip with company name */
+.maplibregl-popup.project-hover-tooltip {
+  pointer-events: none;
+  z-index: 5;
+  max-width: 260px;
+}
+.maplibregl-popup.project-hover-tooltip .maplibregl-popup-content {
+  padding: 9px 12px;
+  background: #202529;
+  border-radius: 0;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+  font-family: var(--font-body), Inter, sans-serif;
+  max-width: 260px;
+  word-wrap: break-word;
+  overflow-wrap: anywhere;
+}
+.maplibregl-popup.project-hover-tooltip .maplibregl-popup-tip {
+  border-top-color: #202529;
+  border-bottom-color: #202529;
+}
+.hover-tooltip-body {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.hover-tooltip-type {
+  font-family: var(--font-body), monospace;
+  font-size: 9px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--color-haze);
+  font-weight: 600;
+  white-space: nowrap;
+}
+.hover-tooltip-title {
+  font-family: var(--font-display), sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: #ffffff;
+  letter-spacing: -0.005em;
+  line-height: 1.3;
+  word-wrap: break-word;
+}
+
+/* Map: navigation control style — sharp corners + on light surface */
+.maplibregl-ctrl-group {
+  border-radius: 0 !important;
+  background: rgba(255, 255, 255, 0.92) !important;
+  border: 1px solid rgba(0, 0, 0, 0.15) !important;
+  box-shadow: none !important;
+}
+.maplibregl-ctrl-group button {
+  background: transparent !important;
+}
+.maplibregl-ctrl-group button:hover {
+  background: rgba(0, 0, 0, 0.06) !important;
+}
+.maplibregl-ctrl-attrib {
+  background: rgba(255, 255, 255, 0.85) !important;
+  color: rgba(38, 50, 56, 0.7) !important;
+}
+.maplibregl-ctrl-attrib a {
+  color: rgba(38, 50, 56, 0.95) !important;
+}

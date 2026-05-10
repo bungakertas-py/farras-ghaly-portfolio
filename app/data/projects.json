@@ -1,0 +1,360 @@
+[
+  {
+    "id": "ws-cesgs",
+    "kind": "workplace",
+    "slug": "cesgs-surabaya",
+    "title": "Center for Environmental, Social, and Governance Studies",
+    "type": "Affiliation",
+    "city": "Surabaya",
+    "lat": -7.271072,
+    "lon": 112.759730,
+    "year": 2026,
+    "model": "Climate dan Extreme Event Modeling",
+    "scope": "Research base untuk kajian iklim dan kejadian ekstrem berbasis data observasi serta reanalisis ERA5 dan GFS.",
+    "role": "Mengembangkan automasi Python untuk akuisisi data, analisis deret waktu, dan penyusunan laporan teknis untuk klien serta stakeholder."
+  },
+  {
+    "id": "13",
+    "slug": "asimilasi-rdi-jakarta",
+    "title": "Asimilasi WRF-Chem DKI Jakarta",
+    "type": "Pemodelan Dispersi",
+    "city": "DKI Jakarta",
+    "lat": -6.194056,
+    "lon": 106.822143,
+    "year": 2025,
+    "model": "WRF-Chem",
+    "pollutants": ["NO2", "PM10", "PM2.5", "SO2", "CO"],
+    "scope": "Membandingkan 4 cara berbeda menghitung emisi industri Jakarta untuk melihat mana yang paling akurat. Hasilnya 25 animasi peta sebaran 5 polutan udara.",
+    "role": "Setup model WRF-Chem, menjalankan asimilasi untuk 4 skenario, dan membuat panel animasi perbandingan.",
+    "client": "Resilience Development Initiative",
+    "images": [
+      { "src": "/images/projects/13-1.gif", "label": "Skenario Non-Asimilasi (NO2)" },
+      { "src": "/images/projects/13-2.gif", "label": "Asimilasi inventori AP-42 (NO2)" },
+      { "src": "/images/projects/13-3.gif", "label": "Asimilasi inventori EMEP (NO2)" }
+    ]
+  },
+  {
+    "id": "14",
+    "slug": "wrfchem-tangsel",
+    "title": "WRF-Chem Kota Tangerang Selatan",
+    "type": "Pemodelan Dispersi",
+    "city": "Tangerang Selatan",
+    "lat": -6.295,
+    "lon": 106.708,
+    "year": 2025,
+    "model": "WRF-Chem",
+    "pollutants": ["NO2", "PM10", "PM2.5", "SO2", "CO"],
+    "scope": "Memetakan sebaran polusi udara di Tangerang Selatan dari lebih dari 50 ruas jalan dan 60 sumber industri. Membandingkan 4 skenario untuk menemukan kontributor polusi terbesar.",
+    "role": "Inventarisasi emisi, simulasi multi-skenario, dan analisis kontribusi tiap sumber.",
+    "client": "Dinas Lingkungan Hidup Kota Tangerang Selatan",
+    "images": [
+      { "src": "/images/projects/14-1.gif", "label": "Skenario Tanpa Asimilasi (NO2)" },
+      { "src": "/images/projects/14-2.gif", "label": "Asimilasi Sumber Jalan (NO2)" },
+      { "src": "/images/projects/14-3.gif", "label": "Asimilasi Gabungan Jalan dan Titik (NO2)" }
+    ]
+  },
+  {
+    "id": "12",
+    "slug": "rdi-rapid-air-jakarta",
+    "title": "RDI Rapid Air DKI Jakarta",
+    "type": "Pemodelan Dispersi",
+    "city": "DKI Jakarta",
+    "lat": -6.194056,
+    "lon": 106.822143,
+    "year": 2025,
+    "model": "AERMOD",
+    "pollutants": ["NO2", "PM10", "PM2.5", "SO2", "CO"],
+    "scope": "Memprediksi kualitas udara Jakarta tahun 2025 dan 2040 untuk 4 skenario bahan bakar: kondisi sekarang, batubara biomassa, gas batubara, dan gas penuh.",
+    "role": "Inventarisasi 23 sumber titik industri, simulasi 4 skenario, visualisasi proyeksi.",
+    "client": "Resilience Development Initiative",
+    "images": [
+      { "src": "/images/projects/12-1.jpg", "label": "Skenario Baseline 2025 (NO2)" },
+      { "src": "/images/projects/12-2.jpg", "label": "Skenario Coal-Biomass 50:50 (NO2)" },
+      { "src": "/images/projects/12-3.jpg", "label": "Skenario Gas 100% (NO2)" }
+    ]
+  },
+  {
+    "id": "18",
+    "slug": "ta-marapi-wrf-hysplit",
+    "title": "Trajektori Polutan Erupsi Gunung Marapi",
+    "type": "Tugas Akhir",
+    "city": "Bukit Kototabang, Sumatera Barat",
+    "lat": -0.20,
+    "lon": 100.32,
+    "year": 2025,
+    "model": "WRF-ARW dan HYSPLIT",
+    "pollutants": ["SO2", "PM10", "PM2.5"],
+    "scope": "Melacak ke mana abu vulkanik dan polutan dari erupsi Gunung Marapi terbawa angin sampai ke Stasiun Pemantau Udara Bukit Kototabang.",
+    "role": "Menjalankan 7 konfigurasi WRF, memilih yang paling akurat, lalu simulasi trajektori 3 ketinggian dan pencocokan dengan citra satelit Sentinel 5P.",
+    "client": "Institut Teknologi Sumatera",
+    "images": [
+      { "src": "/images/ta-trajectory-fix.png", "label": "Peta Lintasan Polutan Forward dan Backward" },
+      { "src": "/images/ta-aai.png", "label": "Absorbing Aerosol Index Sentinel-5P" },
+      { "src": "/images/ta-trajcluster.png", "label": "Cluster Means 21 Trajektori Mundur" }
+    ]
+  },
+  {
+    "id": "16",
+    "kind": "module",
+    "slug": "modul-camx",
+    "title": "Penyusunan Modul Instalasi CAMx",
+    "type": "Modul Teknis",
+    "city": "Bandar Lampung",
+    "lat": -5.358214,
+    "lon": 105.314183,
+    "year": 2025,
+    "model": "CAMx 7.10 di Linux Ubuntu",
+    "scope": "Menyusun modul instalasi CAMx 12 halaman untuk lingkungan Linux Ubuntu, mulai dari persiapan sistem hingga uji test case. Mendokumentasikan kompilasi 4 library pendukung (Zlib, HDF5, NetCDF, MPICH).",
+    "role": "Penulis modul teknis, dokumentasi proses kompilasi dan konfigurasi Makefile.",
+    "client": "Institut Teknologi Sumatera",
+    "pdfUrl": "/modul-camx.pdf"
+  },
+  {
+    "id": "17",
+    "kind": "module",
+    "slug": "modul-wrf",
+    "title": "Modul Menjalankan Model WRF",
+    "type": "Modul Praktikum",
+    "city": "Bandar Lampung",
+    "lat": -5.354000,
+    "lon": 105.319000,
+    "year": 2025,
+    "model": "WRF-ARW, WPS, ARWpost di Linux Ubuntu",
+    "scope": "Modul 26 halaman untuk praktikum Pemodelan Cuaca dan Iklim. Cover full workflow WRF mulai dari unduh data GFS, bikin domain via WRF Domain Wizard, preprocessing WPS (geogrid, ungrib, metgrid), running WRFV3, sampai post-processing ARWpost menjadi file .ctl dan .dat siap GrADS.",
+    "role": "Penulis modul praktikum, susun listing perintah Linux, tabel parameter namelist, dan ringkasan workflow lengkap.",
+    "client": "Institut Teknologi Sumatera",
+    "pdfUrl": "/modul-wrf.pdf"
+  },
+  {
+    "id": "11b",
+    "slug": "clean-air-asia",
+    "title": "Clean Air Asia Jabodetabek",
+    "type": "Inventarisasi Emisi",
+    "city": "Jabodetabek dan Jawa Barat",
+    "lat": -6.40,
+    "lon": 107.00,
+    "isRegion": true,
+    "regionBounds": [[-7.10, 106.40], [-6.10, 108.80]],
+    "year": 2025,
+    "model": "GIS dan Inventarisasi",
+    "pollutants": ["10 polutan"],
+    "scope": "Menghitung emisi 10 jenis polutan dari kendaraan dan industri di Jabodetabek, lalu memetakan sebarannya untuk dukungan kebijakan kualitas udara.",
+    "role": "Digitasi 20 km jaringan jalan, kontrol kualitas data 5000 fasilitas industri, dan menyusun rekomendasi wilayah prioritas.",
+    "client": "Clean Air Asia",
+    "images": [
+      { "src": "/images/projects/11b-1.jpg", "label": "Distribusi Spasial NOx Kota Depok" },
+      { "src": "/images/projects/11b-2.jpg", "label": "Distribusi Spasial CO Kabupaten Bogor" },
+      { "src": "/images/projects/11b-3.jpg", "label": "Distribusi Spasial PM10 Kabupaten Purwakarta" }
+    ]
+  },
+  {
+    "id": "08",
+    "slug": "pertek-kiss",
+    "title": "PT Kawasan Industri Sun Shine",
+    "type": "Persetujuan Teknis",
+    "city": "Cirebon",
+    "lat": -6.830723,
+    "lon": 108.743086,
+    "year": 2025,
+    "model": "AERMET dan AERMOD",
+    "pollutants": ["SO2", "PM10", "CO"],
+    "scope": "Memodelkan sebaran debu dan gas dari aktivitas kendaraan di jalan utama kawasan industri di Cirebon.",
+    "role": "Hitung beban emisi jalan, simulasi dispersi, dan menyusun BAB IV Pertek Emisi.",
+    "images": [
+      { "src": "/images/projects/08-1.jpg", "label": "KLTP NO2" },
+      { "src": "/images/projects/08-2.jpg", "label": "Mobilisasi Pekerja PM10" },
+      { "src": "/images/projects/08-3.jpg", "label": "Mobilisasi Peralatan SO2" }
+    ]
+  },
+  {
+    "id": "10",
+    "slug": "pertek-sukses-investa",
+    "title": "PT Sukses Investa Anugrah Propertindo",
+    "type": "Persetujuan Teknis",
+    "city": "Cimahi",
+    "lat": -6.917560,
+    "lon": 107.534349,
+    "year": 2025,
+    "model": "AERMET dan AERMOD",
+    "pollutants": ["SO2", "NO2", "TSP", "Benzene", "Xylene", "Toluene"],
+    "scope": "Memodelkan sebaran 6 polutan termasuk benzene, toluene, dan xylene dari 5 cerobong pabrik di Cimahi.",
+    "role": "Pengolahan data meteorologi 10 tahun, simulasi dispersi, dan menyusun BAB II Rona Awal serta BAB IV Pertek Emisi.",
+    "images": [
+      { "src": "/images/projects/10-1.jpg", "label": "Sebaran Toluene Kondisi Kering" },
+      { "src": "/images/projects/10-2.jpg", "label": "Sebaran Benzene Kondisi Kering" },
+      { "src": "/images/projects/10-3.jpg", "label": "Sebaran Xylene Kondisi Kering" }
+    ]
+  },
+  {
+    "id": "01",
+    "slug": "amdal-dreamer-sports",
+    "title": "PT Indonesia Dreamers Sports",
+    "type": "AMDAL",
+    "city": "Cirebon",
+    "lat": -6.780129,
+    "lon": 108.626767,
+    "year": 2025,
+    "model": "AERMOD",
+    "pollutants": ["SO2", "TSP", "CO", "NO2"],
+    "scope": "Memodelkan dampak emisi udara dari pembangunan dan operasional fasilitas olahraga di Cirebon.",
+    "role": "Hitung beban emisi sumber jalan, simulasi dispersi 3 kondisi, dan menyusun BAB VI Prakiraan Dampak.",
+    "images": [
+      { "src": "/images/projects/01-1.jpg", "label": "KLTP NO2" },
+      { "src": "/images/projects/01-2.jpg", "label": "Mobilisasi Peralatan dan Material PM10" },
+      { "src": "/images/projects/01-3.jpg", "label": "Penyiapan Lahan SO2" }
+    ]
+  },
+  {
+    "id": "15",
+    "slug": "publication-flood-ml",
+    "title": "Urban Flood Susceptibility Modeling Bandar Lampung",
+    "type": "Publikasi Akademik",
+    "city": "Bandar Lampung",
+    "lat": -5.42,
+    "lon": 105.27,
+    "year": 2026,
+    "model": "Machine Learning dan GIS",
+    "pollutants": [],
+    "scope": "Mengembangkan model machine learning untuk memprediksi area rawan banjir di Bandar Lampung dengan data kejadian banjir 2015 sampai 2024. Sudah terbit di Jurnal Geografi Universitas Negeri Medan, terindeks SINTA 1.",
+    "role": "Pengolahan data, pelatihan dan evaluasi 4 model machine learning, serta penulisan manuskrip bersama Alvin Pratama dan Andreas Boni Baik Simamora.",
+    "client": "Institut Teknologi Sumatera",
+    "link": "https://jurnal.unimed.ac.id/2012/index.php/geo/article/view/72252",
+    "images": [
+      { "src": "/images/projects/15-1.png", "label": "Hasil Prediksi Kerawanan Banjir" },
+      { "src": "/images/projects/15-2.jpeg", "label": "Inventarisasi Kejadian Banjir Historis" }
+    ]
+  },
+  {
+    "id": "02",
+    "slug": "amdal-melati-segar",
+    "title": "PT Melati Segar Makmur",
+    "type": "AMDAL",
+    "city": "Batam",
+    "lat": 1.111708,
+    "lon": 104.097738,
+    "year": 2025,
+    "model": "AERMOD",
+    "pollutants": ["PM10", "PM2.5", "SO2", "CO", "NO2"],
+    "scope": "Memodelkan sebaran 5 polutan udara dari 3 sumber jalan di sekitar fasilitas di Batam.",
+    "role": "Beban emisi jalan, simulasi dispersi, dan menyusun BAB VI AMDAL.",
+    "images": [
+      { "src": "/images/projects/02-1.jpg", "label": "KLTP NO2" },
+      { "src": "/images/projects/02-2.jpg", "label": "Mobilisasi Kendaraan Operasional NO2" },
+      { "src": "/images/projects/02-3.jpg", "label": "Konstruksi Bangunan dan Sarana Pendukung NO2" }
+    ]
+  },
+  {
+    "id": "03",
+    "slug": "amdal-ecogreen",
+    "title": "PT Ecogreen Oleochemicals",
+    "type": "AMDAL",
+    "city": "Batam",
+    "lat": 1.064870,
+    "lon": 104.133648,
+    "year": 2025,
+    "model": "AERMET dan AERMOD",
+    "pollutants": ["PM10", "PM2.5", "SO2", "CO", "NO2"],
+    "scope": "Memodelkan sebaran 5 polutan dari 3 ruas jalan dan 20 lebih sumber titik industri kimia di Batam.",
+    "role": "Pengolahan meteorologi 10 tahun, dispersi multi-sumber, dan menyusun BAB VI AMDAL.",
+    "images": [
+      { "src": "/images/projects/03-1.jpg", "label": "Operasional Industri NO2" },
+      { "src": "/images/projects/03-2.jpg", "label": "Konstruksi Bangunan PM10" },
+      { "src": "/images/projects/03-3.jpg", "label": "Mobilisasi Peralatan CO" }
+    ]
+  },
+  {
+    "id": "04",
+    "slug": "amdal-freewall",
+    "title": "PT Free Well Internasional",
+    "type": "AMDAL",
+    "city": "Cirebon",
+    "lat": -6.836326,
+    "lon": 108.746735,
+    "year": 2025,
+    "model": "AERMOD",
+    "pollutants": ["SO2", "PM10", "PM2.5", "CO", "NO2"],
+    "scope": "Memodelkan sebaran 5 polutan dari 2 sumber jalan dan 4 cerobong industri di Cirebon.",
+    "role": "Hitung beban emisi gabungan, simulasi dispersi, dan menyusun BAB VI AMDAL.",
+    "images": [
+      { "src": "/images/projects/04-1.jpg", "label": "KLTP NO2" },
+      { "src": "/images/projects/04-2.jpg", "label": "Mobilisasi Pekerja CO" },
+      { "src": "/images/projects/04-3.jpg", "label": "Mobilisasi Peralatan SO2" }
+    ]
+  },
+  {
+    "id": "05",
+    "slug": "amdal-dahju-foam",
+    "title": "PT Dahju Foam Product",
+    "type": "AMDAL dan Persetujuan Teknis",
+    "city": "Cirebon",
+    "lat": -6.827262,
+    "lon": 108.736242,
+    "year": 2025,
+    "model": "AERMOD",
+    "pollutants": ["SO2", "NO2", "PM10", "CO"],
+    "scope": "Memodelkan dispersi 4 polutan dari sumber jalan di pabrik foam Cirebon dengan 5 skenario operasi.",
+    "role": "Beban emisi, simulasi multi-skenario, dan menyusun BAB IV Pertek serta BAB VI AMDAL.",
+    "images": [
+      { "src": "/images/projects/05-1.jpg", "label": "Sebaran PM10 Kondisi Kering" },
+      { "src": "/images/projects/05-2.jpg", "label": "Sebaran PM10 Kondisi Basah" },
+      { "src": "/images/projects/05-3.jpg", "label": "Penyiapan Lahan NOx" }
+    ]
+  },
+  {
+    "id": "06",
+    "slug": "pertek-everwood",
+    "title": "PT Everwood Industries Indonesia",
+    "type": "Persetujuan Teknis",
+    "city": "Batam",
+    "lat": 1.050017,
+    "lon": 103.925588,
+    "year": 2025,
+    "model": "AERMET dan AERMOD",
+    "pollutants": ["SO2", "NO2", "TSP", "VOC"],
+    "scope": "Memodelkan sebaran 4 polutan termasuk VOC dari 2 cerobong utama pabrik di Batam.",
+    "role": "Karakterisasi atmosfer 10 tahun, simulasi dispersi, dan menyusun BAB II serta BAB IV Pertek Emisi.",
+    "images": [
+      { "src": "/images/projects/06-1.jpg", "label": "Sebaran NO2 Kondisi Kering" },
+      { "src": "/images/projects/06-2.jpg", "label": "Sebaran VOC Kondisi Kering" },
+      { "src": "/images/projects/06-3.jpg", "label": "Sebaran NO2 Kondisi Basah" }
+    ]
+  },
+  {
+    "id": "07",
+    "slug": "pertek-progressive-alumina",
+    "title": "PT Progressive Indonesia Alumina",
+    "type": "Persetujuan Teknis",
+    "city": "Kotawaringin Timur",
+    "lat": -2.655591,
+    "lon": 112.976638,
+    "year": 2025,
+    "model": "AERMET dan AERMOD",
+    "pollutants": ["SO2", "TSP", "NO2"],
+    "scope": "Memodelkan sebaran 3 polutan dari 2 cerobong utama pabrik alumina di Kalimantan Tengah.",
+    "role": "Karakterisasi atmosfer 10 tahun, simulasi dispersi, dan menyusun BAB II serta BAB IV Pertek Emisi.",
+    "images": [
+      { "src": "/images/projects/07-1.jpg", "label": "Total NO2 Kondisi Kering" },
+      { "src": "/images/projects/07-2.jpg", "label": "Total SO2 Kondisi Kering" },
+      { "src": "/images/projects/07-3.jpg", "label": "Total TSP Kondisi Kering" }
+    ]
+  },
+  {
+    "id": "09",
+    "slug": "pertek-hayi",
+    "title": "PT How Are You Indonesia",
+    "type": "Persetujuan Teknis",
+    "city": "Cimahi",
+    "lat": -6.915636,
+    "lon": 107.536674,
+    "year": 2025,
+    "model": "AERMET dan AERMOD",
+    "pollutants": ["SO2", "NO2", "TSP"],
+    "scope": "Memodelkan sebaran 3 polutan dari 4 cerobong produksi di kawasan Cimahi.",
+    "role": "Profil atmosfer 10 tahun, simulasi dispersi, dan menyusun BAB II serta BAB IV Pertek Emisi.",
+    "images": [
+      { "src": "/images/projects/09-1.jpg", "label": "Sebaran NO2 Kondisi Kering" },
+      { "src": "/images/projects/09-2.jpg", "label": "Sebaran NO2 Kondisi Basah" },
+      { "src": "/images/projects/09-3.jpg", "label": "Sebaran TSP Kondisi Kering" }
+    ]
+  }
+]
